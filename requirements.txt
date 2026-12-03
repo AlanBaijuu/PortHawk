@@ -1,0 +1,6 @@
+# PortHawk uses only the Python standard library (Python 3.10+).
+# No third-party packages are required.
+#
+# Optional development tools (uncomment to use):
+# pytest>=8.0
+# black>=24.0
