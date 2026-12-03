@@ -31,8 +31,8 @@ python --version
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/porthawk.git
-cd porthawk
+git clone https://github.com/AlanBaijuu/PortHawk.git
+cd PortHawk
 ```
 
 ### 2. (Optional) Create a virtual environment
